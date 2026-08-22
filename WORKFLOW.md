@@ -30,4 +30,3 @@ During the initial code generation in Round 2, the AI attempted to define the su
 ## 5. Review Effort & Time-to-Merge
 - **Round 1:** The initial generation took under 15 seconds, but would require 20–30 minutes of manual refactoring to add accessibility, strict validation, and unit tests before passing a pull request review.
 - **Round 2:** Crafting the precise specification prompt took 3 minutes, generation took 20 seconds, and the resulting code was immediately ready to merge with passing tests. Spec-driven generation is significantly faster end-to-end.
-EOF
